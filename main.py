@@ -1,4 +1,4 @@
-"""Write one honest excuse for missing a deadline."""
+"""Emit a single truthful reason for a missed deadline into /output/entry.txt."""
 
 import os
 
